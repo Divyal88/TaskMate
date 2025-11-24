@@ -73,3 +73,11 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Firebase config (optional - client configs are public but good practice)
+# Uncomment the line below if you want to keep your config private
+# src/config/firebaseConfig.ts
+
+# Android release keystore and properties
+android/key.properties
+android/app/my-release-key.keystore
